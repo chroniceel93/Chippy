@@ -11,16 +11,13 @@
 
 #include "tehBEEP.h"
 
-#include <cstdint>
-#include <cstdlib>
-
 namespace chippy {
 
 class tehAUDIO {
 private:
     tehBEEP *speaker;
 
-    // Variables used for our ring buffer
+    // Variables used for our audio buffer
     // Credit to David Gow's Handmade Penguin tutorial, Getting Circular with
     //  SDL Audio by Eric Scrivner, and to LazyFoo's SDL tutorial, with which I 
     //  kludged together something that barely works!
@@ -28,14 +25,7 @@ private:
     // https://davidgow.net/handmadepenguin/ch8.html
     // https://ericscrivner.me/2017/10/getting-circular-sdl-audio/
 
-    struct audio_ring_buffer {
-        int Size; // Size of our buffer, in bytes
-        int writeCursor; // Where we will insert data into our buffer
-        int playCursor; // Where we will read data from the buffer
-        void *data;
-    };
-
-    audio_ring_buffer buffer;
+    void *audio_buffer;
         // CONSTANT BLOCK
     // These vars define our audio output.
     int samplesPerSecond;
@@ -50,11 +40,15 @@ private:
     int sampleCount;
     int bufferSize;
 
+    // Set to true if we need to generate audio for the buffer. Init to true for
+    //  initial data buffer.
+    bool soundNeeded;
+
     // Keep this one around always increasing (and looping), so we have
     //   a constant tone.
     unsigned int runningSampleIndex;
 
-    void sendDataToBuffer(int len);
+    void sendDataToBuffer();
 public:
     
     tehAUDIO(tehBEEP& in);
