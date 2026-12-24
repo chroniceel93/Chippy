@@ -3,6 +3,13 @@
 // #include "chipperSDL.h"
 #include "chipperSDL3.h"
 
+// SDL_ONLY disables our GUI
+// Expect this statement to get more complex if we end up implementing 
+//  multiple GUIs.
+#ifndef SDL_ONLY
+#include "chipperFLTK.h"
+#endif
+
 // #include <nfd.h>
 #include <iostream>
 #include <getopt.h>
