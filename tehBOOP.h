@@ -9,6 +9,8 @@
 #ifndef TEHBOOP_H_
 #define TEHBOOP_H_
 
+namespace chippy {
+
 /**
  * @brief tehBOOP is a virtual interface for handling user input.
  * 
@@ -51,5 +53,7 @@ public:
      */
     virtual unsigned char get_key_pressed() const = 0;
 };
+
+}
 
 #endif

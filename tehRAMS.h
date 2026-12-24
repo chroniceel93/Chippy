@@ -10,6 +10,8 @@
 
 #include <cstddef> // for size_t
 
+namespace chippy {
+
 /**
  * @class tehRAMS
  * @brief A class for handling emulation of a Chip-8's System Memory.
@@ -75,5 +77,7 @@ public:
      */
     bool write_ram(unsigned int addr, unsigned char val);
 };
+
+}
 
 #endif

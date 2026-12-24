@@ -14,6 +14,8 @@
 #include <cstdint>
 #include <cstdlib>
 
+namespace chippy {
+
 class tehAUDIO {
 private:
     tehBEEP *speaker;
@@ -81,5 +83,7 @@ public:
     void SoundTick(bool mute);
 
 };
+
+}
 
 #endif

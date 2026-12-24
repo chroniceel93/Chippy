@@ -8,11 +8,14 @@
 #include <FL/Fl.H>
 #include <FL/Fl_Window.H>
 #include <FL/Fl_Box.H>
+
 namespace chippy{
+
 class chipperFLTK {
 public:
     int run(int argc, char * argv[]);
 };
+
 }
 #endif
 

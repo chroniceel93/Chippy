@@ -1,5 +1,7 @@
 #include "tehAUDIO.h"
 
+using namespace chippy;
+
 tehAUDIO::tehAUDIO(tehBEEP& in) {
     this->speaker = &in;
 

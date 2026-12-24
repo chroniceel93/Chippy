@@ -1,5 +1,6 @@
 #include "tehVIDEO.h"
 
+using namespace chippy;
 
 tehVIDEO::tehVIDEO(tehSCREEN& s, chippy::systype sys) {
     this->screen = &s;

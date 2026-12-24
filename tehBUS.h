@@ -17,6 +17,8 @@
 #include "tehBOOP.h"
 #include "tehBEEP.h"
 
+namespace chippy {
+
 /**
  * @brief tehBUS connects all of our interfaces together.
  * 
@@ -149,5 +151,7 @@ public:
      */
     void screm();
 };
+
+}
 
 #endif

@@ -1,5 +1,7 @@
 #include "tehBUS.h"
 
+using namespace chippy;
+
 tehBUS::tehBUS(tehSCREEN& s, tehBEEP& b, tehBOOP& k, chippy::systype sys) 
                  : screen(s)
                  , speaker(b)

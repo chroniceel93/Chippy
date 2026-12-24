@@ -16,6 +16,10 @@
 #include <stdexcept>
 #include <string>
 
+namespace chippy {
+    using std::string;
+    using std::fstream;
+
 /**
  * @class tehROM
  * @brief A class for reading a file into memory in chunks.
@@ -39,15 +43,15 @@ private:
     /**< Index of the current chunk being read. */
     int currentChunk;
     /**< File stream object used to open and read the file. */
-    std::fstream file; 
+    fstream file; 
     /**< Name of the file to be read. */
-    std::string fileName; 
+    string fileName; 
 
     /**
      * @brief Determines the size of a file.
      * @param filename The name of the file.
      */
-    void read_file_size(std::string filename);
+    void read_file_size(string filename);
 public:
     /**
      * @brief Default constructor.
@@ -58,7 +62,7 @@ public:
      * @brief Constructor that initializes the object with a file.
      * @param filename The name of the file to be read.
      */
-    tehROM(std::string filename);
+    tehROM(string filename);
 
     /**
      * @brief Destructor that closes the open file.
@@ -75,7 +79,9 @@ public:
      * @brief Reads the next chunk of data from the file.
      * @return The next chunk as a string.
      */
-    std::string read_next_chunk();
+    string read_next_chunk();
 };
+
+}
 
 #endif

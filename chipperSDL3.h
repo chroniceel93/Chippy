@@ -17,6 +17,8 @@
 #include "SDL3/SDL_main.h"
 #include "SDL3/SDL_audio.h"
 
+namespace chippy{
+
 /**
  * @brief chipperSDL3 implements the tehSCREEN, tehBEEP, and tehBOOP interfaces.
  * 
@@ -126,5 +128,7 @@ public:
     int get_bytes_per_sample();
     int get_buffer_size();
 };
+
+}
 
 #endif

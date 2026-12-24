@@ -33,7 +33,7 @@ int WinMain(int argc, char *argv[]) {
 #else
 int main(int argc, char *argv[]) {
 #endif
-    chipperSDL3* sdl;
+    chippy::chipperSDL3* sdl;
     chippy::tehCHIP* b;
 
     std::string romFileName = "";
@@ -108,15 +108,13 @@ int main(int argc, char *argv[]) {
         std::cout << "Rom file not specified!\n";
     } else {
         try {
-            // sdl = new chipperSDL3();
-            // b = new chippy::tehCHIP(*sdl, *sdl, *sdl, compat);
-            chippy::chipperFLTK *gui = new chippy::chipperFLTK();
-            return gui->run(argc, argv);
-            // b->load_program(romFileName);
-            // b->execute();
+            sdl = new chippy::chipperSDL3();
+            b = new chippy::tehCHIP(*sdl, *sdl, *sdl, compat);
+            b->load_program(romFileName);
+            b->execute();
             std::cout << "Exiting program!" << std::endl;
-            // delete b;
-            // delete sdl;
+            delete b;
+            delete sdl;
         } catch (const std::out_of_range &e) {
             std::cout << "Out of range error: " << e.what() << std::endl;
         } catch (const std::exception &e) {

@@ -7,6 +7,8 @@
 #include "tehBOOP.h"
 #include "tehBEEP.h"
 
+namespace chippy {
+
 class chipperNULL: public tehSCREEN, public tehBOOP, public tehBEEP {
 public:
 	void copy_screen(bool* data, int size);
@@ -26,4 +28,5 @@ public:
 	unsigned char get_key_pressed() const;
 };
 
+}
 #endif

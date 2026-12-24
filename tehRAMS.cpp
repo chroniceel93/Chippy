@@ -3,6 +3,8 @@
 #include <stdexcept>
 #include <iostream>
 
+using namespace chippy;
+
 bool tehRAMS::validate_memory_access(unsigned int addr) {
     return (addr < size) ? true : false;
 }

@@ -11,6 +11,8 @@
 
 #include <cstdint>
 
+namespace chippy {
+
 /**
  * @brief tehBOOP is a virtual interface for handling audio output.
  * 
@@ -56,5 +58,7 @@ class tehBEEP {
  */
     virtual int get_buffer_size() = 0;
 };
+
+}
 
 #endif

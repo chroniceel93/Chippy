@@ -14,9 +14,11 @@
 #include "tehCOMMONZ.h"
 #include "tehSCREEN.h"
 
+namespace chippy {
+
 class tehVIDEO {
 private:
-    tehSCREEN *screen;
+    chippy::tehSCREEN *screen;
 
     // This array of pixels acts as our vram.
     bool *pixel_array;
@@ -106,7 +108,7 @@ public:
      * @param s A pointer to a tehSCREEN interface.
      * @param sys A variable holding the current quirks mode.
      */
-    tehVIDEO(tehSCREEN& s, chippy::systype sys = chippy::CHIP8);
+    tehVIDEO(tehSCREEN& s, systype sys = CHIP8);
 
     /**
      * @brief Safely destructs the framebuffer.
@@ -185,5 +187,7 @@ public:
      */
     int get_framebuffer_width();
 };
+
+}
 
 #endif

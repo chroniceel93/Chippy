@@ -9,6 +9,8 @@
 #ifndef TEHSCREEN_H_
 #define TEHSCREEN_H_
 
+namespace chippy{
+
 /**
  * @brief tehSCREEN is a virtual interface for displaying screen data
  * 
@@ -60,5 +62,7 @@ public:
  */
     virtual int get_height() = 0;
 };
+
+}
 
 #endif

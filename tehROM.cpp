@@ -1,5 +1,7 @@
 #include "tehROM.h"
 
+using namespace chippy;
+
 tehROM::tehROM() {
     // Init to sane defaults
     this->fileSize = 0;

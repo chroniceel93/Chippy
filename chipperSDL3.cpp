@@ -1,5 +1,7 @@
 #include "chipperSDL3.h"
 
+using namespace chippy;
+
 // Init SDL
 
 bool chipperSDL3::init_SDL() {
