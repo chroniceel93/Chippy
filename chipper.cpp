@@ -134,22 +134,22 @@ int main(int argc, char *argv[]) {
    it with a static cast to the chipperNULL pointer type. We do this with 
    chipperSDL3 too, where appropriate.
 */
-                gui = new chipperNULL();
-                scr = static_cast<chipperNULL*>(gui);
-                bep = static_cast<chipperNULL*>(gui);
-                bop = static_cast<chipperNULL*>(gui);
+                gui = nullptr;
+                scr = nullptr;
+                bep = nullptr;
+                bop = nullptr;
             } else if (!enableFLTK) {
                 // Window handling is broken for SDL_Only case
                 // Exit events no longer work.
-                gui = new chipperNULL();
-                scr = new chipperSDL3();
-                bep = static_cast<chipperSDL3*>(scr);
-                bop = static_cast<chipperSDL3*>(scr);
+                gui = nullptr;
+                scr = new chippy::chipperSDL3();
+                bep = static_cast<chippy::chipperSDL3*>(scr);
+                bop = static_cast<chippy::chipperSDL3*>(scr);
             } else {
-                gui = new chipperFLTK();
-                scr = new chipperSDL3();
-                bep = static_cast<chipperSDL3*>(scr);
-                bop = static_cast<chipperSDL3*>(scr);
+                gui = new chippy::chipperFLTK();
+                scr = new chippy::chipperSDL3();
+                bep = static_cast<chippy::chipperSDL3*>(scr);
+                bop = static_cast<chippy::chipperSDL3*>(scr);
             }
             b = new chippy::tehCHIP(*scr, *bep, *bop, *gui, compat);
             // FLTK MUST be initialized before SDL.
