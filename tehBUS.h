@@ -61,9 +61,15 @@ public:
      * @param s A pointer to any class that implements tehSCREEN.
      * @param b A pointer to any class that implements tehBEEP.
      * @param k A pointer to any class that implements tehBOOP.
+     * @param g A pointer to any class that implements tehGUI.
      * @param sys The value identifying the current quirks mode.
      */
-    tehBUS(tehSCREEN& s, tehBEEP& b, tehBOOP& k, chippy::systype sys = chippy::CHIP8);
+    tehBUS(
+          tehSCREEN& s
+        , tehBEEP& b
+        , tehBOOP& k
+        , chippy::systype sys = chippy::CHIP8
+    );
     
     /**
      * @brief The tehBUS class destructor.
@@ -83,7 +89,7 @@ public:
      * 
      * @return If true, we should exit, otherwise continue.
      */
-    bool get_exit_state();
+    // bool get_exit_state();
 
     // Memory
     

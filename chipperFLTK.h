@@ -3,13 +3,12 @@
 
 // If SDL_ONLY is set, we don't compile in any GUI support.
 #ifndef SDL_ONLY
-// #include "chipperGUI.h"
+#include "tehGUI.h"
 
 #include <FL/Fl.H>
+#include <FL/Fl_Button.H>
 #include <FL/Fl_Window.H>
 #include <FL/Fl_Box.H>
-
-namespace chippy{
 
 // Alright, let's sketch this out- 
 // Window w/ dropdowns, display area, and status bar at the bottom.
@@ -20,10 +19,34 @@ namespace chippy{
 // Settings menu should have System Selection, support for individual quirks,
 //  setting the interpreter speed 
 
-class chipperFLTK {
+namespace chippy{
+
+class chipperFLTK: public tehGUI{
+private:
+    Fl_Window *main_window;
+    Fl_Box *box;
+    Fl_Button *paws;
+
+    bool is_exit;
+    bool is_paused;
 public:
-    int run(int argc, char * argv[]);
-};
+    chipperFLTK();
+    ~chipperFLTK();
+
+    void load_rom(std::string filename);
+
+    static void pause_button_callback(Fl_Widget*, void* v);
+    bool get_pause_state();
+
+    chippy::systype get_quirks_mode();
+    void set_quirks_mode(chippy::systype quirks_mode);
+
+    int get_interpreter_speed();
+    void set_interpreter_speed(int interpreter_speed);
+
+    void process_gui_events();
+    bool get_exit_state();
+} ;
 
 }
 #endif

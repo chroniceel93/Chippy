@@ -19,13 +19,7 @@ tehAUDIO::tehAUDIO(tehBEEP& in) {
     this->halfWavePeriod = this->squareWavePeriod / 2;
     this->sampleCount = this->samplesPerSecond / 60;
     this->bufferSize = (this->sampleCount * 4) * this->bytesPerSample;
-    // this->runningSampleIndex = 0;
-    // Initialize, and allocate the RingBuffer.
-    // this->buffer.Size = this->bufferSize;
-    // this->buffer.writeCursor = 0;
-    // this->buffer.playCursor = 0;
     this->audio_buffer = malloc(this->bufferSize);
-    // this->buffer.data = malloc(this->buffer.Size);
 
     // Zero out buffer
     for (int i = 0; i < this->bufferSize ; i++) {

@@ -17,6 +17,7 @@
 #include "tehROM.h"
 #include "tehBUS.h"
 #include "tehCPUS.h"
+#include "tehGUI.h"
 
 namespace chippy {
 
@@ -34,8 +35,12 @@ private:
     tehBUS *bus;
     /** A pointer to our processor. */
     tehCPUS *processor;
+    /** A pointer to our GUI. */
+    tehGUI *gui;
     /** Contains our current quirks mode. */
     systype operating_mode;
+
+    bool exit;
 
 public:
     /**
@@ -46,7 +51,7 @@ public:
      * @param k Reference to an input object, to be used by the system.
      * @param opMode Sets the quirks and operating mode of the system.
      */
-    tehCHIP(tehSCREEN& s, tehBEEP& b, tehBOOP& k, systype opMode);
+    tehCHIP(tehSCREEN& s, tehBEEP& b, tehBOOP& k, tehGUI& g, systype opMode);
 
     /**
      * @brief Destructs the Chip-8 interpreter.
