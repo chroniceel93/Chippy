@@ -74,4 +74,44 @@ bool chipperFLTK::get_exit_state() {
     return this->is_exit;
 }
 
+// STUB
+void chipperFLTK::copy_screen(bool* data, int size) {
+    return;
+}
+
+// STUB
+void chipperFLTK::refresh_screen() {
+    return;
+}
+
+// STUB
+void chipperFLTK::set_resolution(int w, int h) {
+    return;
+}
+
+// STUB 
+int chipperFLTK::get_width() {
+    return 0;
+}
+
+// STUB
+int chipperFLTK::get_height() {
+    return 0;
+}
+
+// STUB
+void chipperFLTK::process_keypad_events() {
+    return;
+}
+
+// STUB
+bool chipperFLTK::is_key_pressed(unsigned char value) const {
+    return false;
+}
+
+// STUB
+unsigned char chipperFLTK::get_key_pressed() const {
+    return '0';
+}
+
 #endif
