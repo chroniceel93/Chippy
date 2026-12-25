@@ -7,7 +7,7 @@
 namespace chippy {
 using namespace chippy;
     
-class tehGUI: public tehSCREEN {
+class tehGUI {
 public:
     virtual ~tehGUI() {}
 
