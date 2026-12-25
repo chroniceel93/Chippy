@@ -11,6 +11,15 @@
 
 namespace chippy{
 
+// Alright, let's sketch this out- 
+// Window w/ dropdowns, display area, and status bar at the bottom.
+// File -> Open Rom, Save State, Load State, Exit
+// VM -> Pause, Reset, Settings
+// Help -> Keybinds, About
+// Stub out first, worry about functionality later
+// Settings menu should have System Selection, support for individual quirks,
+//  setting the interpreter speed 
+
 class chipperFLTK {
 public:
     int run(int argc, char * argv[]);

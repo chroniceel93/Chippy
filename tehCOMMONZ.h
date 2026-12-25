@@ -41,5 +41,7 @@ namespace chippy{
         CHIP8, CHIP48, SUPERCHIP10, SUPERCHIP11
     };    
 }
-
 #endif
+
+
+// TODO: Set default speeds per quirks mode.

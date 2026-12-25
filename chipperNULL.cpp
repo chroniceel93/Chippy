@@ -1,5 +1,7 @@
 #include "chipperNULL.h"
 
+using namespace chippy;
+
 void chipperNULL::copy_screen(bool* data, int size) {
 	return;
 }
