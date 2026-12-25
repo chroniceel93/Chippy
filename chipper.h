@@ -2,7 +2,6 @@
 #include "tehCOMMONZ.h"
 // #include "chipperSDL.h"
 #include "chipperSDL3.h"
-#include "chipperFLTK.h"
 
 // SDL_ONLY disables our GUI
 // Expect this statement to get more complex if we end up implementing 
